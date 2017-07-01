@@ -1,6 +1,6 @@
 ## Scanned books and articles
 
-[Bloch, Maurice (1977) The Past and the Present in the Present](zoran-cuckovic.from.hr/materials/Bloch-Past-in-the-present.pdf)
+[Bloch, Maurice (1977) The Past and the Present in the Present](http://zoran-cuckovic.from.hr/materials/Bloch-Past-in-the-present.pdf)
 
 [Goody, Jack (ed.) (1958) The developmental cycle in domestic groups](zoran-cuckovic.from.hr/materials/Goody-Developemental-Cycles.pdf)
 
